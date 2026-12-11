@@ -1,4 +1,4 @@
-import { Locator, Page } from "playwright";
+import type { Locator, Page } from "@playwright/test";
 
 export class GeneralElements{
     protected loginLink: Locator; // protected -> restrição de acesso / loginLink -> nome da variavel / Locator -> tipo da variavel

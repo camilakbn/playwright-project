@@ -1,6 +1,6 @@
-import { Page } from "playwright";
+import type { Page } from "@playwright/test";
 import { ShoppingPage } from "../page/ShoppingPage";
-import { expect } from "playwright/test";
+import { expect } from "@playwright/test";
 
 export class ShoppingActions extends ShoppingPage {
     constructor(page: Page) {
@@ -53,11 +53,11 @@ export class ShoppingActions extends ShoppingPage {
     }
 
     public async addItemToWishlist () {
-        await expect(this.wishlishItem).toBeVisible();
-        await this.wishlishItem.click();
-        await expect(this.addToWishlishButton).toBeVisible();
-        await this.addToWishlishButton.click();
-        await expect(this.notificationWishlish).toBeVisible();
+        await expect(this.wishlistItem).toBeVisible();
+        await this.wishlistItem.click();
+        await expect(this.addToWishlistButton).toBeVisible();
+        await this.addToWishlistButton.click();
+        await expect(this.notificationWishlist).toBeVisible();
     }
 
     public async removeItemFromWishlist () {

@@ -1,6 +1,6 @@
-import { Page } from "playwright";
+import type { Page } from "@playwright/test";
 import { GeneralElements } from "../page/GeneralElements";
-import { expect } from "playwright/test";
+import { expect } from "@playwright/test";
 
 export class ElementsActions extends GeneralElements {
     // Extends -> Hierarquia. Significa que ElementsActions é filho de GeneralElements
@@ -18,7 +18,7 @@ export class ElementsActions extends GeneralElements {
         await this.shoppingCartLink.click();
     }
 
-    public async clickOnWishlish(){
+    public async clickOnWishlist(){
         await expect(this.wishlist).toBeVisible();
         await this.wishlist.click();
     }

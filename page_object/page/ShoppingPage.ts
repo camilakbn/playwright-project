@@ -1,4 +1,4 @@
-import { Locator, Page } from "playwright";
+import type { Locator, Page } from "@playwright/test";
 import { GeneralElements } from "./GeneralElements";
 
 export class ShoppingPage extends GeneralElements {
@@ -10,9 +10,9 @@ export class ShoppingPage extends GeneralElements {
     protected country: Locator;
     protected state: Locator;
     protected estimateShipping: Locator;
-    protected wishlishItem: Locator;
-    protected addToWishlishButton: Locator;
-    protected notificationWishlish: Locator;
+    protected wishlistItem: Locator;
+    protected addToWishlistButton: Locator;
+    protected notificationWishlist: Locator;
     protected itemQuantity: Locator;
     protected updateShoppingCart: Locator;
     protected emptyShoppingCart: Locator;
@@ -33,9 +33,9 @@ export class ShoppingPage extends GeneralElements {
         this.country = page.locator('#CountryId[name="CountryId"]');//consertar esse localizador
         this.state = page.locator('.state-input');
         this.estimateShipping = page.locator('input[name="estimateshipping"]');
-        this.wishlishItem = page.locator('[class="product-title"] a[href="/health"]');
-        this.addToWishlishButton = page.locator('[type="button"][value="Add to wishlist"]');
-        this.notificationWishlish = page.locator('#bar-notification p.content');
+        this.wishlistItem = page.locator('[class="product-title"] a[href="/health"]');
+        this.addToWishlistButton = page.locator('[type="button"][value="Add to wishlist"]');
+        this.notificationWishlist = page.locator('#bar-notification p.content');
         this.itemQuantity = page.locator('.qty [type="text"]');
         this.updateShoppingCart = page.locator('[type="submit"][name="updatecart"]');
         this.emptyShoppingCart = page.locator('.order-summary-content');

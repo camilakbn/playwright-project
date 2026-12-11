@@ -1,6 +1,6 @@
-import { Page } from "playwright";
+import type { Page } from "@playwright/test";
 import { LoginPage } from "../page/LoginPage";
-import { expect } from "playwright/test";
+import { expect } from "@playwright/test";
 
 export class LoginActions extends LoginPage {
     constructor(page: Page) {//test
